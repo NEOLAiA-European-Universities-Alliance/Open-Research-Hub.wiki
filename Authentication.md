@@ -3,5 +3,5 @@ Accept the Open Data license and Privacy Policy, then enter your email address a
 Check your email, insert the One-Time Password received, and click “Login” to access the platform.
 
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/Open-Research-Hub/blob/main/docs/img/O1%20Personal%20Page.PNG" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/Open-Research-Hub/blob/main/docs/img/O1%20Personal%20Page.PNG" width="80%">
 </p>
